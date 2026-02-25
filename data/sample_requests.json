@@ -1,0 +1,10 @@
+{
+  "bot_name": "CERNBot/1.0",
+  "requests": [
+    { "name": "Google", "url": "https://www.google.com" },
+    { "name": "GitHub", "url": "https://www.github.com" },
+    { "name": "CERN", "url": "https://home.cern" },
+    { "name": "CVMFS Docs", "url": "https://cvmfs.readthedocs.io" },
+    { "name": "HTTPBin", "url": "https://httpbin.org/get" }
+  ]
+}
